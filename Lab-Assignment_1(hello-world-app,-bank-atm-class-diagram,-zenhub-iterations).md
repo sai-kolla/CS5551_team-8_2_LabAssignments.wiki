@@ -48,9 +48,11 @@ Zenhub iteration3
 
 ![](https://github.com/sai-kolla/CS5551_team-8_2_LabAssignments/blob/master/Documentation/ZENHUB%20ITERATION%203.PNG)
 
+
+Class Diagram for Bank ATM.
+
 * Drawn the class diagram for bank atm by creating classes like Bank, Account holder, Account and ATM machine with required Attributes and operations and connected them with the appropriate relationships.
 
-Class Diagram for Bank ATM
 
 ![](https://github.com/sai-kolla/CS5551_team-8_2_LabAssignments/blob/master/Documentation/bank%20atm%20Class%20diagram.PNG)
 
